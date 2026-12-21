@@ -1,0 +1,10 @@
+name: ara3344
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Symmetry & Tessellation Study Coach — plans a friendly study routine for tessellations: sessions, exercises, review and streak goal (ARA 3344, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3344:
+    main: src/main.cr
